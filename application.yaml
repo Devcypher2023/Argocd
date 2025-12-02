@@ -7,7 +7,7 @@ spec:
   project: default
   # add the git repo where argo CD will connect to track and sync changes
   source:
-    repoURL: https://github.com/utrains/argocd-app-config.git
+    repoURL: https://github.com/Devcypher2023/Argocd.git
     targetRevision: HEAD
     # path totrack inside the repository
     path: dev
